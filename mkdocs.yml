@@ -1,0 +1,42 @@
+site_name: Infraudit Documentation
+site_description: Official documentation for Infraudit
+site_author: Pratik Mahalle
+site_url: https://pratik-mahalle.github.io/docs-website
+
+repo_name: pratik-mahalle/infraudit
+repo_url: https://github.com/pratik-mahalle/infraudit
+
+theme:
+  name: material
+  palette:
+    primary: indigo
+    accent: indigo
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - search.suggest
+    - search.highlight
+
+nav:
+  - Home: index.md
+  - Getting Started:
+    - Installation: getting-started/installation.md
+    - Quick Start: getting-started/quickstart.md
+  - User Guide:
+    - Overview: guide/overview.md
+    - Configuration: guide/configuration.md
+    - Usage: guide/usage.md
+  - API Reference: api/reference.md
+  - Contributing: contributing.md
+
+markdown_extensions:
+  - admonition
+  - codehilite
+  - pymdownx.superfences
+  - pymdownx.tabbed
+  - toc:
+      permalink: true
+
+plugins:
+  - search
